@@ -19,3 +19,7 @@ This version stores models in IndexedDB on the current browser and device only. 
 This version is a model library and viewer. It does not reconstruct 3D geometry from a 2D image. That requires a genuine 3D reconstruction model/service; no such generation is included here.
 
 Three.js is loaded from unpkg CDN, so the viewer needs an internet connection.
+
+
+## Katalog model terbitan
+Model dalam `models/catalog.json` akan dimuat turun dan ditambah ke IndexedDB browser secara automatik apabila website dibuka. Untuk menerbitkan model baharu, tambah fail model (OBJ + MTL jika perlu) dan rekod katalog baharu. Ini menyegerakkan model terbitan daripada repositori; ia bukan sambungan masa nyata terus daripada ChatGPT dan tidak menyegerakkan model import peribadi antara peranti.
